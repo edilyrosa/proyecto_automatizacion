@@ -5,17 +5,17 @@
 
 
 #* FRECUENCIA DEL ENVIO
-FRECIENCIA = 'diaria' # dependera de la hora. → HORA_ENVIO
+FRECUENCIA = 'diaria' # dependera de la hora. → HORA_ENVIO
                     #'semanal', dependera del dia de la semana → DIA_SEMANA; dependera de la hora. → HORA_ENVIO
                     # 'mensual', dependera del dia de la semana → DIA_MES; 
                     # 'invervalos' ependera de cada N minutos → INVERTALO_MINUTOS
 HORA_ENVIO = '08:00' # → '13:00'
 DIA_SEMANA = 'monday'
 DIA_MES = 1
-INVERTALO_MINUTOS = 60
+INVERVALO_MINUTOS = 60
 
 # *OPCION EXTRA
-EJECUTAR_AL_NICIAR = False # True es para que, cuando has run de la app, se envie de una y luego a la hora programada.
+EJECUTAR_AL_INICIAR = True # True es para que, cuando has run de la app, se envie de una y luego a la hora programada.
 
 
 # *DESTINATARIOS
@@ -29,12 +29,15 @@ DESTINATARIOS = [
 
 ASUNTO = 'Reporte Diario de Trabajadores'
 
-CUERPO = '''Estimad@
-Adjunto...
+CUERPO = '''
 
-Ante cual....
+Estimado/a,
 
-Saludos...
+Adjuntamos el reporte diario de trabajadores generado automáticamente
+con datos actualizados al día de hoy.
 
-Sistema de RRHH...
+Ante cualquier consulta, no dude en contactarnos.
+
+Saludos cordiales,
+Sistema de RRHH Automatizado
 '''

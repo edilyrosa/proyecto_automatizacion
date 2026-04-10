@@ -1,3 +1,8 @@
+nombre = __name__  
+# __name__ es una variable especial que representa el nombre del módulo actual. 
+# Si el módulo se ejecuta directamente, __name__ será igual a "__main__". 
+# Si el módulo se importa desde otro módulo, __name__ será igual al nombre del módulo.
+
 def saludar(nombre):
     print(f'Hola {nombre}')
 

@@ -18,7 +18,7 @@ def main():
             # directamente en el sistema (variables de entorno del sistema operativo, servicios como AWS Secrets Manager, etc.).
         
         URL = os.environ.get('SUPABASE_URL')
-        KEY= os.environ.get('SUPABASE_KEY')
+        KEY = os.environ.get('SUPABASE_KEY')
         
         print(URL, KEY) #! Esto es posible 
         # supabase  = create_client(URL, KEY)
@@ -34,8 +34,8 @@ def main():
     try:
         supabase = create_client(URL, KEY)
         print('✅ Clinete supabase creado exitosamente !!')
-    except:
-        print('❌ Error en credenciales') 
+    except Exception as e: 
+        print(f'❌ Error en credenciales, {e}') 
         return  
     
     #* 3 Consulta de los datos
@@ -56,8 +56,8 @@ def main():
             print(f'Registro No. {i}')
             print(json.dumps(row, indent=2, ensure_ascii=False))
             print()
-    except:
-        print('❌ Error al obtener al data')
+    except Exception as e: 
+        print(f'❌ Error al obtener los datos, {e}')
         return
 
 
