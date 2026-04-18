@@ -9,7 +9,7 @@ FRECUENCIA = 'diaria' # dependera de la hora. → HORA_ENVIO
                     #'semanal', dependera del dia de la semana → DIA_SEMANA; dependera de la hora. → HORA_ENVIO
                     # 'mensual', dependera del dia de la semana → DIA_MES; 
                     # 'invervalos' ependera de cada N minutos → INVERTALO_MINUTOS
-HORA_ENVIO = '08:00' # → '13:00'
+HORA_ENVIO = '16:50' # → '13:00'
 DIA_SEMANA = 'monday'
 DIA_MES = 1
 INVERVALO_MINUTOS = 60
